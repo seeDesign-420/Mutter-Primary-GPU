@@ -1,0 +1,8 @@
+{
+  "name": "Mutter Primary GPU",
+  "description": "Override primary GPU selection for Wayland",
+  "uuid": "mutter-primary-gpu@zaidka.github.io",
+  "shell-version": ["48", "49", "50"],
+  "url": "https://github.com/zaidka/mutter-primary-gpu",
+  "version": 2
+}
